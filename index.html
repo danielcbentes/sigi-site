@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SIGI · Sistemas de Inteligência, Governança e Inovação</title>
+<meta name="description" content="SIGI – Sistemas de Inteligência & Governança Ltda. Startup de tecnologia: desenvolvimento de software, consultoria e suporte em tecnologia para empresas, órgãos públicos e organizações. Eusébio, Ceará.">
+<link rel="icon" type="image/png" sizes="32x32" href="img/sigi-favicon-32.png">
+<link rel="apple-touch-icon" href="img/sigi-icone-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --marinho:#0F2A47; --aco:#1F4E79; --petroleo:#1B7F8C; --turquesa:#14B8A6;
+    --ardosia:#3D4B5C; --nevoa:#F5F7FA; --branco:#FFFFFF; --azulclaro:#BFD4EA; --agua:#7FD6CC;
+    --titulo:"Space Grotesk", system-ui, sans-serif;
+    --texto:"Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--texto);color:var(--ardosia);background:var(--branco);line-height:1.6;font-size:17px}
+  a{color:var(--aco)}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  h1,h2,h3{font-family:var(--titulo);color:var(--marinho);line-height:1.15}
+  h2{font-size:clamp(1.7rem,3vw,2.2rem);margin-bottom:12px}
+  .eyebrow{font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--petroleo);margin-bottom:10px}
+
+  header{position:sticky;top:0;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid #E6EAF0;z-index:10}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .marca{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .marca img{width:34px;height:34px}
+  .marca span{font-family:var(--titulo);font-weight:700;font-size:1.55rem;color:var(--marinho);letter-spacing:.02em}
+  nav a{margin-left:26px;text-decoration:none;color:var(--ardosia);font-weight:500;font-size:.95rem}
+  nav a:hover{color:var(--marinho)}
+
+  .hero{background:var(--marinho);color:var(--branco);padding:96px 0 104px;position:relative;overflow:hidden}
+  .hero .wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:center}
+  .hero h1{color:var(--branco);font-size:clamp(2.2rem,5vw,3.4rem);margin-bottom:12px}
+  .hero .linha{width:72px;height:5px;border-radius:3px;background:var(--turquesa);margin:20px 0 22px}
+  .hero p{color:#D9E3EF;font-size:1.12rem;max-width:560px}
+  .hero .eyebrow{color:var(--agua)}
+  .botao{display:inline-block;margin-top:30px;background:var(--turquesa);color:var(--marinho);font-weight:600;text-decoration:none;padding:13px 26px;border-radius:10px}
+  .botao:hover{background:var(--agua)}
+  .simbolo{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:300px;justify-self:end;width:100%}
+  .simbolo div{aspect-ratio:1;border-radius:22%}
+  .s1{background:var(--branco)} .s2{background:var(--turquesa);border-radius:50%!important}
+  .s3{background:var(--azulclaro)} .s4{background:var(--agua)}
+
+  section{padding:88px 0}
+  .claro{background:var(--nevoa)}
+  .intro{max-width:720px;font-size:1.08rem}
+  .grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px;margin-top:40px}
+  .cartao{background:var(--branco);border:1px solid #E3E8EF;border-radius:16px;padding:28px}
+  .claro .cartao{border-color:#E3E8EF}
+  .cartao h3{font-size:1.2rem;margin:14px 0 8px}
+  .cartao p{font-size:.97rem}
+  .icone{width:42px;height:42px;border-radius:11px}
+  .i1{background:var(--marinho)} .i2{background:var(--aco)} .i3{background:var(--petroleo)} .i4{background:var(--turquesa);border-radius:50%}
+
+  .produto{display:flex;flex-direction:column}
+  .produto .tag{font-size:.78rem;font-weight:600;color:var(--petroleo);text-transform:uppercase;letter-spacing:.1em}
+  .produto a{margin-top:auto;padding-top:14px;font-weight:600;text-decoration:none}
+
+  .subtitulo{font-size:1.45rem;margin:64px 0 8px}
+  .principios{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px;margin-top:36px}
+  .principios div{border-left:4px solid var(--turquesa);padding-left:18px}
+  .principios strong{display:block;font-family:var(--titulo);color:var(--marinho);font-size:1.1rem;margin-bottom:4px}
+
+  .contato{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+  .dados{background:var(--branco);border:1px solid #E3E8EF;border-radius:16px;padding:30px}
+  .dados dt{font-size:.78rem;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--petroleo);margin-top:16px}
+  .dados dt:first-child{margin-top:0}
+  .dados dd{color:var(--marinho);font-weight:500}
+
+  footer{background:var(--marinho);color:#B9C7D8;padding:40px 0;font-size:.9rem}
+  footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+  footer strong{color:var(--branco)}
+  footer a{color:var(--agua)}
+
+  @media (max-width:760px){
+    nav{display:none}
+    .hero{padding:64px 0 72px}
+    .hero .wrap,.contato{grid-template-columns:1fr}
+    .simbolo{display:none}
+    section{padding:64px 0}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#inicio" aria-label="SIGI, página inicial">
+      <img src="img/sigi-simbolo.svg" alt="">
+      <span>SIGI</span>
+    </a>
+    <nav aria-label="Menu principal">
+      <a href="#quem-somos">Quem somos</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#solucoes">Soluções</a>
+      <a href="#contato">Contato</a>
+      <a href="privacidade.html">Privacidade e LGPD</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Startup de tecnologia · Sistemas de Inteligência, Governança e Inovação</p>
+        <h1>Tecnologia para uma gestão mais inteligente, segura e transparente.</h1>
+        <div class="linha"></div>
+        <p>A SIGI desenvolve sistemas, aplicativos e soluções de dados que ajudam empresas, órgãos públicos e organizações a planejar, acompanhar resultados e decidir com segurança.</p>
+        <a class="botao" href="#contato">Fale com a SIGI</a>
+      </div>
+      <div class="simbolo" aria-hidden="true">
+        <div class="s1"></div><div class="s2"></div><div class="s3"></div><div class="s4"></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="quem-somos">
+    <div class="wrap">
+      <p class="eyebrow">Quem somos</p>
+      <h2>Uma startup brasileira de tecnologia</h2>
+      <p class="intro">A <strong>SIGI – Sistemas de Inteligência &amp; Governança Ltda.</strong> é uma startup brasileira de tecnologia, enquadrada no Marco Legal das Startups (Lei Complementar nº 182/2021), sediada em Eusébio, Ceará. Unimos desenvolvimento de software, análise de dados e inteligência artificial ao conhecimento de gestão para criar ferramentas simples de usar, seguras e alinhadas à Lei Geral de Proteção de Dados (LGPD).</p>
+      <div class="principios">
+        <div><strong>Inteligência</strong>Dados organizados e indicadores claros para apoiar cada decisão.</div>
+        <div><strong>Governança</strong>Processos acompanhados de ponta a ponta, com transparência e controle.</div>
+        <div><strong>Inovação</strong>Inteligência artificial e boas práticas de segurança desde o primeiro dia.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicos" class="claro">
+    <div class="wrap">
+      <p class="eyebrow">Serviços</p>
+      <h2>O que fazemos</h2>
+      <div class="grade">
+        <div class="cartao"><div class="icone i1"></div><h3>Desenvolvimento de software</h3><p>Sistemas web, aplicativos para iPhone e Android e APIs, sob medida e licenciados para cada cliente.</p></div>
+        <div class="cartao"><div class="icone i2"></div><h3>Consultoria em tecnologia</h3><p>Diagnóstico, planejamento e implantação de soluções digitais para a gestão.</p></div>
+        <div class="cartao"><div class="icone i3"></div><h3>Suporte e manutenção</h3><p>Acompanhamento contínuo, atualizações, cópias de segurança e atendimento aos usuários.</p></div>
+        <div class="cartao"><div class="icone i4"></div><h3>Pesquisa e desenvolvimento</h3><p>Estudo e aplicação de inteligência artificial, segurança da informação e análise de dados.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="solucoes">
+    <div class="wrap">
+      <p class="eyebrow">Soluções</p>
+      <h2>Nossos sistemas</h2>
+      <p class="intro">Plataformas próprias da SIGI, com aplicativo, portal web e servidor seguro.</p>
+      <div class="grade">
+        <div class="cartao produto">
+          <span class="tag">Gestão de projetos e indicadores</span>
+          <h3>AcompanhAI</h3>
+          <p>Acompanhamento de projetos estratégicos das secretarias, indicadores da educação e planejamento orçamentário, com apoio de inteligência artificial.</p>
+          <a href="https://acompanhai.tec.br" rel="noopener">acompanhai.tec.br →</a>
+        </div>
+        <div class="cartao produto">
+          <span class="tag">Gestão de projetos e indicadores</span>
+          <h3>GestAI</h3>
+          <p>Plataforma de gestão: projetos, ouvidoria e indicadores fiscais em um só lugar.</p>
+          <a href="https://gestai.tec.br" rel="noopener">gestai.tec.br →</a>
+        </div>
+      </div>
+
+      <h3 class="subtitulo">Ecossistema Leve</h3>
+      <p class="intro">Aplicativos para iPhone, iPad e Mac que tornam a organização do dia a dia e o acompanhamento de projetos mais leves.</p>
+      <div class="grade">
+        <div class="cartao produto">
+          <span class="tag">Produtividade pessoal</span>
+          <h3>Leve Organizer</h3>
+          <p>Tarefas, hábitos e captura rápida de ideias, num jeito de organizar sem cobranças, pensado também para quem tem TDAH.</p>
+        </div>
+        <div class="cartao produto">
+          <span class="tag">Acompanhamento executivo</span>
+          <h3>Leve Project</h3>
+          <p>Acompanhamento de projetos por marcos: situação, próximo passo, responsável e previsão, para executivos, conselheiros e gestores.</p>
+        </div>
+        <div class="cartao produto">
+          <span class="tag">Análise financeira</span>
+          <h3>Leve CAPAG</h3>
+          <p>Mostra, explica e projeta a Capacidade de Pagamento (CAPAG) calculada pelo Tesouro Nacional para os municípios brasileiros, para prefeitos, secretários de finanças e contadores.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato" class="claro">
+    <div class="wrap contato">
+      <div>
+        <p class="eyebrow">Contato</p>
+        <h2>Fale com a SIGI</h2>
+        <p class="intro">Para conhecer nossas soluções, pedir uma demonstração ou falar sobre um projeto, escreva para nós.</p>
+        <a class="botao" href="mailto:atendimento@sigi.dev.br">atendimento@sigi.dev.br</a>
+      </div>
+      <dl class="dados">
+        <dt>Razão social</dt><dd>Sistemas de Inteligência &amp; Governança Ltda.</dd>
+        <dt>Nome fantasia</dt><dd>SIGI</dd>
+        <dt>CNPJ</dt><dd>66.090.212/0001-15</dd>
+        <dt>Endereço</dt><dd>Rua Zildênia, 1166, Sala 004 · Amador<br>Eusébio – CE · CEP 61769-180 · Brasil</dd>
+        <dt>E-mail</dt><dd><a href="mailto:atendimento@sigi.dev.br">atendimento@sigi.dev.br</a></dd>
+        <dt>Proteção de dados (LGPD)</dt><dd><a href="mailto:dpo@sigi.dev.br">dpo@sigi.dev.br</a></dd>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><strong>SIGI</strong> · Sistemas de Inteligência &amp; Governança Ltda. · CNPJ 66.090.212/0001-15</div>
+    <div><a href="privacidade.html">Privacidade e LGPD</a> · © 2026 SIGI. Todos os direitos reservados.</div>
+  </div>
+</footer>
+
+</body>
+</html>
